@@ -1,286 +1,307 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>Little Christmas Moments ❤️</title>
-<meta name="description" content="A little Christmas surprise, made with love.">
-<meta property="og:title" content="A Little Christmas Surprise ❤️">
-<meta property="og:description" content="Someone has a special Christmas message for you.">
-<meta property="og:image" content="https://private.mastacompsolutions.co.ke/share-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://private.mastacompsolutions.co.ke/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A Little Christmas Surprise ❤️">
-<meta name="twitter:description" content="Someone has a special Christmas message for you.">
-<meta name="twitter:image" content="https://private.mastacompsolutions.co.ke/share-card.png">
+    <title>Little Christmas Moments ❤️</title>
+    <meta
+      name="description"
+      content="A little Christmas surprise, made with love."
+    />
+    <meta property="og:title" content="A Little Christmas Surprise ❤️" />
+    <meta
+      property="og:description"
+      content="Someone has a special Christmas message for you."
+    />
+    <meta
+      property="og:image"
+      content="https://private.mastacompsolutions.co.ke/share-card.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://private.mastacompsolutions.co.ke/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="A Little Christmas Surprise ❤️" />
+    <meta
+      name="twitter:description"
+      content="Someone has a special Christmas message for you."
+    />
+    <meta
+      name="twitter:image"
+      content="https://private.mastacompsolutions.co.ke/share-card.png"
+    />
 
-<style>
-* { box-sizing: border-box; }
+    <style>
+      * {
+        box-sizing: border-box;
+      }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(145deg, #173b32, #09251f);
-  color: #fff8ee;
-  font-family: Georgia, serif;
-}
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(145deg, #173b32, #09251f);
+        color: #fff8ee;
+        font-family: Georgia, serif;
+      }
 
-.card {
-  width: 100%;
-  max-width: 490px;
-  padding: 30px 24px;
-  text-align: center;
-  border: 1px solid #c6a76a;
-  border-radius: 22px;
-  background: rgba(255,255,255,.07);
-  box-shadow: 0 15px 50px #0005;
-}
+      .card {
+        width: 100%;
+        max-width: 490px;
+        padding: 30px 24px;
+        text-align: center;
+        border: 1px solid #c6a76a;
+        border-radius: 22px;
+        background: rgba(255, 255, 255, 0.07);
+        box-shadow: 0 15px 50px #0005;
+      }
 
-.symbol { font-size: 35px; }
+      .symbol {
+        font-size: 35px;
+      }
 
-h1 {
-  font-size: 29px;
-  margin: 13px 0;
-}
+      h1 {
+        font-size: 29px;
+        margin: 13px 0;
+      }
 
-.subtitle {
-  color: #e6d5b7;
-  line-height: 1.7;
-}
+      .subtitle {
+        color: #e6d5b7;
+        line-height: 1.7;
+      }
 
-input, select {
-  display: block;
-  width: 100%;
-  padding: 14px;
-  margin: 12px 0;
-  border: 1px solid #c6a76a;
-  border-radius: 10px;
-  background: #fffaf2;
-  color: #26382e;
-  font-size: 15px;
-}
+      input,
+      select {
+        display: block;
+        width: 100%;
+        padding: 14px;
+        margin: 12px 0;
+        border: 1px solid #c6a76a;
+        border-radius: 10px;
+        background: #fffaf2;
+        color: #26382e;
+        font-size: 15px;
+      }
 
-button {
-  width: 100%;
-  padding: 14px;
-  margin-top: 10px;
-  border: 0;
-  border-radius: 10px;
-  background: #c6a76a;
-  color: #18352c;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
-}
+      button {
+        width: 100%;
+        padding: 14px;
+        margin-top: 10px;
+        border: 0;
+        border-radius: 10px;
+        background: #c6a76a;
+        color: #18352c;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+      }
 
-button.secondary { background: #fffaf2; }
+      button.secondary {
+        background: #fffaf2;
+      }
 
-.hidden { display: none !important; }
+      .hidden {
+        display: none !important;
+      }
 
-.photo {
-  display: block;
-  width: 100%;
-  max-height: 310px;
-  object-fit: cover;
-  border-radius: 16px;
-  margin: 20px 0;
-  border: 1px solid #c6a76a;
-  box-shadow: 0 8px 25px #0004;
-}
+      .photo {
+        display: block;
+        width: 100%;
+        max-height: 310px;
+        object-fit: cover;
+        border-radius: 16px;
+        margin: 20px 0;
+        border: 1px solid #c6a76a;
+        box-shadow: 0 8px 25px #0004;
+      }
 
-.message {
-  white-space: pre-line;
-  text-align: left;
-  line-height: 1.95;
-  font-size: 17px;
-  margin: 24px 2px;
-}
+      .message {
+        white-space: pre-line;
+        text-align: left;
+        line-height: 1.95;
+        font-size: 17px;
+        margin: 24px 2px;
+      }
 
-.signature {
-  color: #e6d5b7;
-  margin-top: 22px;
-  font-size: 17px;
-}
+      .signature {
+        color: #e6d5b7;
+        margin-top: 22px;
+        font-size: 17px;
+      }
 
-.small {
-  font: 12px Arial, sans-serif;
-  color: #d7c9ad;
-  margin-top: 22px;
-}
+      .small {
+        font:
+          12px Arial,
+          sans-serif;
+        color: #d7c9ad;
+        margin-top: 22px;
+      }
 
-.result {
-  font: 12px Arial, sans-serif;
-  overflow-wrap: anywhere;
-  margin-top: 15px;
-  line-height: 1.6;
-}
+      .result {
+        font:
+          12px Arial,
+          sans-serif;
+        overflow-wrap: anywhere;
+        margin-top: 15px;
+        line-height: 1.6;
+      }
 
-.error { color: #ffd0c7; }
+      .error {
+        color: #ffd0c7;
+      }
 
-.footer {
-  margin-top: 28px;
-  font: 11px Arial, sans-serif;
-  color: #b9c5bb;
-}
-</style>
-</head>
+      .footer {
+        margin-top: 28px;
+        font:
+          11px Arial,
+          sans-serif;
+        color: #b9c5bb;
+      }
+    </style>
+  </head>
 
-<body>
-<main class="card">
+  <body>
+    <main class="card">
+      <div class="symbol">🎄 ✨ ❤️</div>
 
-<div class="symbol">🎄 ✨ ❤️</div>
+      <h1 id="heading">Little Christmas Moments</h1>
+      <p class="subtitle" id="intro">Small gestures. Beautiful memories.</p>
 
-<h1 id="heading">Little Christmas Moments</h1>
-<p class="subtitle" id="intro">
-Small gestures. Beautiful memories.
-</p>
+      <!-- CREATOR ACCESS -->
 
-<!-- CREATOR ACCESS -->
+      <section id="creatorLogin" class="hidden">
+        <input
+          id="accessKey"
+          type="password"
+          placeholder="Creator access key"
+        />
+        <button onclick="unlockCreator()">Continue</button>
+        <p id="loginError" class="error"></p>
+      </section>
 
-<section id="creatorLogin" class="hidden">
-  <input id="accessKey" type="password" placeholder="Creator access key">
-  <button onclick="unlockCreator()">Continue</button>
-  <p id="loginError" class="error"></p>
-</section>
+      <!-- CREATOR PAGE -->
 
-<!-- CREATOR PAGE -->
+      <section id="creator" class="hidden">
+        <input id="recipient" placeholder="Recipient's name" />
 
-<section id="creator" class="hidden">
+        <select id="category">
+          <option value="love">My Love ❤️</option>
+          <option value="mum">My Child's Mum 🌷</option>
+          <option value="family">Family 🎄</option>
+          <option value="friend">Friendship 🤗</option>
+          <option value="thanks">Appreciation ✨</option>
+        </select>
 
-  <input id="recipient" placeholder="Recipient's name">
+        <input id="sender" placeholder="Your name (optional)" />
 
-  <select id="category">
-    <option value="love">My Love ❤️</option>
-    <option value="mum">My Child's Mum 🌷</option>
-    <option value="family">Family 🎄</option>
-    <option value="friend">Friendship 🤗</option>
-    <option value="thanks">Appreciation ✨</option>
-  </select>
+        <button onclick="createLink()">Create Surprise Link</button>
 
-  <input id="sender" placeholder="Your name (optional)">
+        <div id="result" class="result"></div>
 
-  <button onclick="createLink()">Create Surprise Link</button>
+        <button id="copy" class="secondary hidden" onclick="copyLink()">
+          Copy Link
+        </button>
 
-  <div id="result" class="result"></div>
+        <button id="whatsapp" class="hidden" onclick="shareWhatsApp()">
+          Share on WhatsApp
+        </button>
+      </section>
 
-  <button id="copy" class="secondary hidden" onclick="copyLink()">
-    Copy Link
-  </button>
+      <!-- RECIPIENT EXPERIENCE -->
 
-  <button id="whatsapp" class="hidden" onclick="shareWhatsApp()">
-    Share on WhatsApp
-  </button>
+      <section id="recipientView" class="hidden">
+        <p class="subtitle" id="greeting"></p>
 
-</section>
+        <img
+          class="photo"
+          id="recipientPhoto"
+          src="christmas.png"
+          alt="A special Christmas memory"
+          onerror="
+            this.onerror = null;
+            this.src = 'christmas.png';
+          "
+        />
 
-<!-- RECIPIENT EXPERIENCE -->
+        <p class="subtitle">Someone has a little surprise for you...</p>
 
-<section id="recipientView" class="hidden">
+        <button id="reveal" onclick="revealMessage()">
+          Open Your Surprise ❤️
+        </button>
 
-  <p class="subtitle" id="greeting"></p>
+        <div id="messageArea" class="hidden">
+          <div class="message" id="message"></div>
 
-  <img
-    class="photo"
-    id="recipientPhoto"
-    src="christmas.png"
-    alt="A special Christmas memory"
-    onerror="this.onerror=null;this.src='christmas.png';"
-  >
+          <p class="signature" id="signature"></p>
 
-  <p class="subtitle">
-    Someone has a little surprise for you...
-  </p>
+          <p class="small">Made with love this Christmas 🎄</p>
+        </div>
+      </section>
 
-  <button id="reveal" onclick="revealMessage()">
-    Open Your Surprise ❤️
-  </button>
+      <!-- INVALID LINK -->
 
-  <div id="messageArea" class="hidden">
+      <section id="invalidView" class="hidden">
+        <p class="subtitle">
+          This Christmas surprise link is unavailable. Please check that you
+          have the correct link.
+        </p>
+      </section>
 
-    <div class="message" id="message"></div>
+      <div class="footer">
+        Little Moments · Small gestures. Beautiful memories. Created with love
+        from MastaComp Solutions
+      </div>
+    </main>
 
-    <p class="signature" id="signature"></p>
-
-    <p class="small">
-      Made with love this Christmas 🎄
-    </p>
-
-  </div>
-
-</section>
-
-<!-- INVALID LINK -->
-
-<section id="invalidView" class="hidden">
-  <p class="subtitle">
-    This Christmas surprise link is unavailable.
-    Please check that you have the correct link.
-  </p>
-</section>
-
-<div class="footer">Little Moments · Small gestures. Beautiful memories.</div>
-
-</main>
-
-<script>
-
-/* =====================================
+    <script>
+      /* =====================================
    1. CREATOR SETTINGS
 ===================================== */
 
-// Change this to your own access key.
-// This is a basic front-end gate, not secure authentication.
+      // Change this to your own access key.
+      // This is a basic front-end gate, not secure authentication.
 
-const CREATOR_KEY = "mychristmas2026..";
+      const CREATOR_KEY = "mychristmas2026..";
 
-/* =====================================
+      /* =====================================
    2. CHRISTMAS MESSAGES
    Edit or add messages here anytime.
 ===================================== */
 
-const messages = {
-
-  love: [
-
-`My beautiful love,
+      const messages = {
+        love: [
+          `My beautiful love,
 
 This Christmas, I want you to know just how special you are to me. Having you in my life is a gift I never want to take for granted.
-
 Thank you for the laughter, the love, the beautiful memories and all the little things that make you uniquely you. You have a way of making ordinary moments feel special, and I hope you never doubt how much you mean to me.
-
 I may not always find the perfect words to express how I feel, but please know that you hold a very special place in my heart.
-
 As we celebrate this Christmas, I wish you happiness, peace, beautiful surprises and everything your heart has been hoping for.
-
 May you always feel loved, appreciated and cherished.
 
 Merry Christmas, my love. ❤️
 
-Always yours. ❤️`,
+Always here for you. ❤️`,
 
-`To my favourite person,
+          `To my favourite person,
 
 If there is one thing I am grateful for this Christmas, it is having you in my life.
-
 Thank you for being part of my journey, for the smiles, the little moments, the affection and the memories we continue to create together.
-
 I hope you know that you are more than just someone special to me. You are someone whose happiness matters, whose smile brightens my days and whose presence I genuinely treasure.
-
 May this season bring you the same warmth and happiness you bring into my world.
 
 I wish you a beautiful Christmas filled with love, laughter and countless reasons to smile.
 
 Merry Christmas, sweetheart. ❤️`,
 
-`My love,
+          `My love,
 
 Christmas is a beautiful reminder that the greatest gifts are not always wrapped in boxes. Sometimes, they come in the form of people who make life more meaningful.
 
@@ -292,305 +313,254 @@ I pray that this Christmas brings you peace, joy, good health and beautiful begi
 
 Never forget how special you are to me.
 
-Merry Christmas, beautiful. ❤️`
-  ],
+Merry Christmas, beautiful. ❤️`,
+        ],
 
-  mum: [
-
-`To a very special woman,
+        mum: [
+          `To a very special woman, an amazing mother
 
 This Christmas, I want to take a moment to genuinely appreciate you.
-
-Thank you for the beautiful gift of our child. It is a blessing that will forever connect us in a very special way, and it is something I will always be grateful for.
-
+Thank you for the beautiful gift of our son. It is a blessing that will forever connect us in a very special way, and it is something I will always be grateful for.
 I appreciate the woman you are, the mother you continue to be and the role you play in our child's life. I know motherhood comes with sacrifices, responsibilities and moments that are not always easy, and I don't want those efforts to go unnoticed.
 
 Life may not always be perfect, and our journey may have its own challenges, but I will never overlook the things worth appreciating.
-
 You deserve kindness, happiness, peace and all the beautiful things life has to offer.
-
 May this Christmas bring warmth to your heart, strength for the days ahead and countless reasons to smile.
 
-Merry Christmas. ❤️🎄`,
+Merry Christmas Mama Vee. ❤️🎄`,
 
-`To an amazing mother,
+          `To a very special woman, an amazing mother
 
-As Christmas comes around, I want you to know that I appreciate you.
+This Christmas, I want to take a moment to genuinely appreciate you.
+Thank you for the beautiful gift of our son. It is a blessing that will forever connect us in a very special way, and it is something I will always be grateful for.
+I appreciate the woman you are, the mother you continue to be and the role you play in our child's life. I know motherhood comes with sacrifices, responsibilities and moments that are not always easy, and I don't want those efforts to go unnoticed.
 
-One of life's greatest blessings is the child we share. That alone gives me a reason to always recognise the special place you hold in our story.
+Life may not always be perfect, and our journey may have its own challenges, but I will never overlook the things worth appreciating.
+You deserve kindness, happiness, peace and all the beautiful things life has to offer.
+May this Christmas bring warmth to your heart, strength for the days ahead and countless reasons to smile.
 
-Thank you for the love, care and dedication you give to our child. I understand that being a mother is not always an easy journey, and I hope you know that the effort you put in matters.
+Merry Christmas Mama Vee. ❤️🎄`,
 
-Beyond everything else, you are a person deserving of happiness, respect, peace and beautiful experiences.
+          `To a very special woman, an amazing mother
 
-I hope this festive season gives you time to smile, rest, feel appreciated and enjoy the little things that make life beautiful.
+This Christmas, I want to take a moment to genuinely appreciate you.
+Thank you for the beautiful gift of our son. It is a blessing that will forever connect us in a very special way, and it is something I will always be grateful for.
+I appreciate the woman you are, the mother you continue to be and the role you play in our child's life. I know motherhood comes with sacrifices, responsibilities and moments that are not always easy, and I don't want those efforts to go unnoticed.
 
-May the coming year be full of blessings and opportunities.
+Life may not always be perfect, and our journey may have its own challenges, but I will never overlook the things worth appreciating.
+You deserve kindness, happiness, peace and all the beautiful things life has to offer.
+May this Christmas bring warmth to your heart, strength for the days ahead and countless reasons to smile.
 
-Merry Christmas, and thank you for being you. ❤️`,
+Merry Christmas Mama Vee. ❤️🎄`,
+        ],
 
-`To a special woman,
-
-This Christmas, I don't want the season to pass without saying thank you.
-
-Thank you for bringing one of the greatest blessings into my life: our child.
-
-I appreciate your strength, your motherhood and the many ways you continue to contribute to our child's life. There are things in life that deserve appreciation regardless of the circumstances, and this is certainly one of them.
-
-I wish you nothing but happiness, good health, peace of mind and success in everything you pursue.
-
-May you always find reasons to be proud of yourself, may your efforts bear beautiful fruits, and may life be gentle with you.
-
-Have a beautiful Christmas. You are appreciated. ❤️🎄`
-  ],
-
-  family: [
-`Family makes life beautiful.
+        family: [
+          `Family makes life beautiful.
 
 May this Christmas bring you laughter, peace, good health and wonderful memories.
-
 Thank you for being part of the people who make life meaningful.
-
 Wishing you a season filled with love and countless blessings. ❤️🎄`,
 
-`Christmas is a time to appreciate the people who make life special.
-
+          `Christmas is a time to appreciate the people who make life special.
 I hope your home is filled with laughter, your heart with peace and your days with beautiful moments.
-
 May the coming year bring you happiness and new blessings.
 
-Merry Christmas! ❤️`
-  ],
+Merry Christmas ❤️`,
+        ],
 
-  friend: [
-`Good friends make life's journey brighter.
-
+        friend: [
+          `Good friends make life's journey brighter.
 Thank you for the laughter, conversations, support and memories. I genuinely appreciate having you in my corner.
-
 May this Christmas bring you happiness, peace and everything good you deserve.
 
-Here's to more beautiful memories ahead. Merry Christmas! 🤗🎄`,
+Here's to more beautiful memories ahead. Merry Christmas and Happy new Year 2027. 🤗🎄`,
 
-`A little Christmas reminder that you are appreciated.
+          `Good friends make life's journey brighter.
+Thank you for the laughter, conversations, support and memories. I genuinely appreciate having you in my corner.
+May this Christmas bring you happiness, peace and everything good you deserve.
 
-Thank you for being a wonderful part of my journey. May your festive season be full of laughter, good company and unforgettable moments.
+Here's to more beautiful memories ahead. Merry Christmas and Happy new Year 2027. 🤗🎄`,
+        ],
 
-Wishing you a beautiful Christmas and an even better year ahead! ❤️`
-  ],
-
-  thanks: [
-`Some people make life brighter simply by being in it.
-
+        thanks: [
+          `Some people make life brighter simply by being in it.
 I just wanted to remind you that you are appreciated. Thank you for the kindness, the support and the little things that perhaps you don't even realise make a difference.
-
 May this Christmas reward you with happiness, peace and beautiful moments.
 
-You deserve good things. Merry Christmas! ❤️`,
+You deserve good things. Merry Christmas. ❤️`,
 
-`This is a little message of appreciation.
-
+          `This is a little message of appreciation.
 Thank you for being someone worth appreciating. The world becomes a little better because of people who bring kindness and goodness into the lives of others.
-
 May your Christmas be beautiful, your heart be peaceful and your coming year be full of blessings.
 
-Merry Christmas! ✨`
-  ]
+Merry Christmas ✨`,
+        ],
+      };
 
-};
-
-/* =====================================
+      /* =====================================
    3. PERSONAL PHOTO SETTINGS
 
    Put these files in the same folder
    as index.html.
 ===================================== */
 
-const photos = {
-  love: "love-photo.png",
-  mum: "mum-photo.png",
-  family: "christmas.png",
-  friend: "christmas.png",
-  thanks: "christmas.png"
-};
+      const photos = {
+        love: "love-photo.png",
+        mum: "mum-photo.png",
+        family: "christmas.png",
+        friend: "christmas.png",
+        thanks: "christmas.png",
+      };
 
-/* =====================================
+      /* =====================================
    4. READ THE LINK
 ===================================== */
 
-const params = new URLSearchParams(window.location.search);
+      const params = new URLSearchParams(window.location.search);
 
-const recipientName = params.get("to");
-const category = params.get("c");
-const senderName = params.get("from");
-const messageNumber = Number(params.get("s"));
+      const recipientName = params.get("to");
+      const category = params.get("c");
+      const senderName = params.get("from");
+      const messageNumber = Number(params.get("s"));
 
-const hasValidLink =
-  recipientName &&
-  messages[category] &&
-  Number.isInteger(messageNumber) &&
-  messageNumber >= 0 &&
-  messageNumber < messages[category].length;
+      const hasValidLink =
+        recipientName &&
+        messages[category] &&
+        Number.isInteger(messageNumber) &&
+        messageNumber >= 0 &&
+        messageNumber < messages[category].length;
 
-/* =====================================
+      /* =====================================
    5. SHOW THE CORRECT PAGE
 ===================================== */
 
-if (hasValidLink) {
+      if (hasValidLink) {
+        document.getElementById("recipientView").classList.remove("hidden");
 
-  document.getElementById("recipientView").classList.remove("hidden");
+        document.getElementById("heading").textContent = "A Little Surprise ❤️";
 
-  document.getElementById("heading").textContent =
-    "A Little Surprise ❤️";
+        document.getElementById("intro").textContent =
+          "Made especially for you.";
 
-  document.getElementById("intro").textContent =
-    "Made especially for you.";
+        document.getElementById("greeting").textContent =
+          "Dear " + recipientName + ",";
 
-  document.getElementById("greeting").textContent =
-    "Dear " + recipientName + ",";
+        document.getElementById("recipientPhoto").src =
+          photos[category] || "christmas.png";
+      } else if (window.location.search) {
+        document.getElementById("invalidView").classList.remove("hidden");
+      } else {
+        document.getElementById("creatorLogin").classList.remove("hidden");
+      }
 
-  document.getElementById("recipientPhoto").src =
-    photos[category] || "christmas.png";
-
-} else if (window.location.search) {
-
-  document.getElementById("invalidView").classList.remove("hidden");
-
-} else {
-
-  document.getElementById("creatorLogin").classList.remove("hidden");
-
-}
-
-/* =====================================
+      /* =====================================
    6. CREATOR ACCESS
 ===================================== */
 
-function unlockCreator() {
+      function unlockCreator() {
+        const enteredKey = document.getElementById("accessKey").value;
 
-  const enteredKey =
-    document.getElementById("accessKey").value;
+        if (enteredKey !== CREATOR_KEY) {
+          document.getElementById("loginError").textContent =
+            "Incorrect access key. Please try again.";
 
-  if (enteredKey !== CREATOR_KEY) {
+          return;
+        }
 
-    document.getElementById("loginError").textContent =
-      "Incorrect access key. Please try again.";
+        document.getElementById("creatorLogin").classList.add("hidden");
+        document.getElementById("creator").classList.remove("hidden");
 
-    return;
-  }
+        document.getElementById("heading").textContent =
+          "Create a Little Moment ❤️";
 
-  document.getElementById("creatorLogin").classList.add("hidden");
-  document.getElementById("creator").classList.remove("hidden");
+        document.getElementById("intro").textContent =
+          "A special Christmas message for someone special.";
+      }
 
-  document.getElementById("heading").textContent =
-    "Create a Little Moment ❤️";
-
-  document.getElementById("intro").textContent =
-    "A special Christmas message for someone special.";
-
-}
-
-/* =====================================
+      /* =====================================
    7. CREATE SHORT MESSAGE LINKS
 ===================================== */
 
-let generatedLink = "";
+      let generatedLink = "";
 
-function createLink() {
+      function createLink() {
+        const name = document.getElementById("recipient").value.trim();
 
-  const name =
-    document.getElementById("recipient").value.trim();
+        const selectedCategory = document.getElementById("category").value;
 
-  const selectedCategory =
-    document.getElementById("category").value;
+        const sender = document.getElementById("sender").value.trim();
 
-  const sender =
-    document.getElementById("sender").value.trim();
+        if (!name) {
+          alert("Please enter the recipient's name.");
+          return;
+        }
 
-  if (!name) {
-    alert("Please enter the recipient's name.");
-    return;
-  }
+        const number = Math.floor(
+          Math.random() * messages[selectedCategory].length,
+        );
 
-  const number = Math.floor(
-    Math.random() * messages[selectedCategory].length
-  );
+        const url = new URL(window.location.href);
 
-  const url = new URL(window.location.href);
+        url.search = "";
 
-  url.search = "";
+        url.searchParams.set("c", selectedCategory);
+        url.searchParams.set("s", number);
+        url.searchParams.set("to", name);
 
-  url.searchParams.set("c", selectedCategory);
-  url.searchParams.set("s", number);
-  url.searchParams.set("to", name);
+        if (sender) {
+          url.searchParams.set("from", sender);
+        }
 
-  if (sender) {
-    url.searchParams.set("from", sender);
-  }
+        generatedLink = url.toString();
 
-  generatedLink = url.toString();
+        document.getElementById("result").textContent = generatedLink;
 
-  document.getElementById("result").textContent =
-    generatedLink;
+        document.getElementById("copy").classList.remove("hidden");
+        document.getElementById("whatsapp").classList.remove("hidden");
+      }
 
-  document.getElementById("copy").classList.remove("hidden");
-  document.getElementById("whatsapp").classList.remove("hidden");
-
-}
-
-/* =====================================
+      /* =====================================
    8. COPY AND SHARE
 ===================================== */
 
-async function copyLink() {
+      async function copyLink() {
+        try {
+          await navigator.clipboard.writeText(generatedLink);
+          alert("Your surprise link has been copied!");
+        } catch (error) {
+          prompt("Copy your surprise link:", generatedLink);
+        }
+      }
 
-  try {
+      function shareWhatsApp() {
+        const text =
+          "I made a little Christmas surprise for you ❤️ Open it here: " +
+          generatedLink;
 
-    await navigator.clipboard.writeText(generatedLink);
-    alert("Your surprise link has been copied!");
+        window.open(
+          "https://wa.me/?text=" + encodeURIComponent(text),
+          "_blank",
+        );
+      }
 
-  } catch (error) {
-
-    prompt("Copy your surprise link:", generatedLink);
-
-  }
-
-}
-
-function shareWhatsApp() {
-
-  const text =
-    "I made a little Christmas surprise for you ❤️ Open it here: " +
-    generatedLink;
-
-  window.open(
-    "https://wa.me/?text=" + encodeURIComponent(text),
-    "_blank"
-  );
-
-}
-
-/* =====================================
+      /* =====================================
    9. REVEAL THE MESSAGE
 ===================================== */
 
-function revealMessage() {
+      function revealMessage() {
+        if (!hasValidLink) return;
 
-  if (!hasValidLink) return;
+        document.getElementById("message").textContent =
+          messages[category][messageNumber];
 
-  document.getElementById("message").textContent =
-    messages[category][messageNumber];
+        document.getElementById("signature").textContent = senderName
+          ? "With love, " + senderName + " ❤️"
+          : "With warm wishes ❤️";
 
-  document.getElementById("signature").textContent =
-    senderName
-      ? "With love, " + senderName + " ❤️"
-      : "With warm wishes ❤️";
+        document.getElementById("messageArea").classList.remove("hidden");
 
-  document.getElementById("messageArea").classList.remove("hidden");
-
-  document.getElementById("reveal").classList.add("hidden");
-
-}
-
-</script>
-</body>
+        document.getElementById("reveal").classList.add("hidden");
+      }
+    </script>
+  </body>
 </html>
