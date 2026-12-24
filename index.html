@@ -1,330 +1,193 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>A Special Christmas Surprise ❤️</title>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Christmas Moments ❤️</title>
+<meta name="description" content="A little Christmas surprise, made with love.">
+<meta property="og:title" content="A Little Christmas Surprise ❤️">
+<meta property="og:description" content="Someone has a special Christmas message for you.">
+<meta property="og:image" content="share-card.jpg">
+<meta property="og:type" content="website">
 
-    <meta
-      name="description"
-      content="A beautiful Christmas surprise made with love."
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Someone Has a Christmas Surprise for You ❤️"
-    />
-    <meta
-      property="og:description"
-      content="A heartfelt Christmas message awaits you."
-    />
-    <meta
-      property="og:image"
-      content="https://private.mastacompsolutions.co.ke/share-card.png"
-    />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:image"
-      content="https://private.mastacompsolutions.co.ke/share-card.png"
-    />
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;padding:20px;
+ display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(145deg,#173b32,#09251f);
+ color:#fff8ee;font-family:Georgia,serif
+}
+.card{
+ width:100%;max-width:480px;padding:30px 23px;
+ text-align:center;border:1px solid #c6a76a;
+ border-radius:22px;background:#ffffff0d;
+ box-shadow:0 15px 50px #0005
+}
+h1{font-size:29px}
+.subtitle{color:#e6d5b7;line-height:1.6}
+input,select{
+ width:100%;padding:14px;margin:10px 0;
+ border:1px solid #c6a76a;border-radius:9px;
+ background:#fffaf2;font-size:15px
+}
+button{
+ width:100%;padding:14px;margin-top:10px;
+ border:0;border-radius:9px;background:#c6a76a;
+ color:#18352c;font-weight:bold;font-size:15px;cursor:pointer
+}
+.secondary{background:#fffaf2}
+.hidden{display:none}
+.photo{width:100%;max-height:240px;object-fit:cover;border-radius:14px;margin:15px 0}
+.message{white-space:pre-line;text-align:left;line-height:1.9;font-size:17px;margin:22px 0}
+.signature{color:#e6d5b7}
+.small{font:12px Arial;color:#d7c9ad;margin-top:22px}
+.result{font:12px Arial;overflow-wrap:anywhere;margin-top:15px}
+</style>
+</head>
 
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        font-family: Georgia, serif;
-        background: #f8f1ec;
-        color: #351d2a;
-      }
-      .container {
-        width: 92%;
-        max-width: 650px;
-        margin: 35px auto;
-        padding: 30px 24px;
-        background: #fffaf7;
-        border-radius: 20px;
-        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
-        text-align: center;
-      }
-      h1 {
-        font-size: 2rem;
-      }
-      .subtitle {
-        color: #987b82;
-        margin-bottom: 25px;
-      }
-      input,
-      select {
-        width: 100%;
-        padding: 13px;
-        margin: 9px 0;
-        border: 1px solid #dfcdd1;
-        border-radius: 9px;
-        font: inherit;
-        background: white;
-      }
-      button {
-        border: 0;
-        border-radius: 30px;
-        padding: 13px 23px;
-        margin: 7px 4px;
-        background: #71394e;
-        color: white;
-        font-size: 15px;
-        cursor: pointer;
-      }
-      .secondary {
-        background: #9b777e;
-      }
-      .hidden {
-        display: none !important;
-      }
-      .photo {
-        width: 100%;
-        max-width: 330px;
-        height: 330px;
-        object-fit: cover;
-        border-radius: 18px;
-        margin: 20px auto;
-        display: block;
-        background: #eee3e5;
-      }
-      .message {
-        white-space: pre-line;
-        line-height: 1.9;
-        text-align: left;
-        margin: 25px 0;
-        font-size: 17px;
-      }
-      .reveal {
-        opacity: 0;
-        transform: translateY(12px);
-        transition: 0.7s ease;
-      }
-      .reveal.show {
-        opacity: 1;
-        transform: translateY(0);
-      }
-      .mum-theme {
-        background: #f0f6ef;
-        color: #294c39;
-      }
-      .mum-theme .container {
-        background: #fbfff9;
-      }
-      .mum-theme button {
-        background: #386b4d;
-      }
-      .signature {
-        margin-top: 25px;
-        font-style: italic;
-        color: #987b82;
-      }
-      .notice {
-        font-size: 13px;
-        color: #987b82;
-        margin-top: 15px;
-      }
-    </style>
-  </head>
+<body>
+<main class="card">
+<div style="font-size:34px">🎄 ✨ ❤️</div>
+<h1 id="heading">Little Christmas Moments</h1>
+<p class="subtitle" id="intro">Small gestures. Beautiful memories.</p>
 
-  <body>
-    <!-- CREATOR PAGE -->
-    <main class="container" id="creator">
-      <h1>Create a Christmas Surprise ❤️</h1>
-      <p class="subtitle">A special message for someone special.</p>
+<section id="creator">
+<input id="recipient" placeholder="Recipient's name">
 
-      <select id="kind">
-        <option value="love01">For My Love</option>
-        <option value="mum01">For My Child's Mum</option>
-      </select>
+<select id="category">
+<option value="love">My Love ❤️</option>
+<option value="mum">My Child's Mum 🌷</option>
+<option value="family">Family 🎄</option>
+<option value="friend">Friendship 🤗</option>
+<option value="thanks">Appreciation ✨</option>
+</select>
 
-      <input id="recipient" placeholder="Recipient's name" />
+<input id="sender" placeholder="Your name (optional)">
 
-      <input id="sender" placeholder="Your name (optional)" />
+<button onclick="createLink()">Create Surprise Link</button>
+<div id="result" class="result"></div>
+<button id="copy" class="secondary hidden" onclick="copyLink()">Copy Link</button>
+<button id="whatsapp" class="hidden" onclick="shareWhatsApp()">Share on WhatsApp</button>
+</section>
 
-      <button onclick="createLink()">Create Surprise Link</button>
+<section id="recipientView" class="hidden">
+<p class="subtitle" id="greeting"></p>
+<img class="photo" src="christmas.jpg" alt="Christmas picture" onerror="this.style.display='none'">
+<p class="subtitle">Someone has a little surprise for you...</p>
+<button id="reveal" onclick="revealMessage()">Open Your Surprise ❤️</button>
 
-      <div id="result" class="hidden">
-        <p>Your surprise link is ready!</p>
-        <input id="generatedLink" readonly />
-        <button onclick="copyLink()">Copy Link</button>
-        <button class="secondary" onclick="shareWhatsApp()">
-          Share on WhatsApp
-        </button>
-      </div>
+<div id="messageArea" class="hidden">
+<div class="message" id="message"></div>
+<p class="signature" id="signature"></p>
+<p class="small">Made with love this Christmas 🎄</p>
+<button class="secondary" onclick="createAnother()">Create a surprise for someone else</button>
+</div>
+</section>
+</main>
 
-      <p class="notice">Small gestures. Beautiful memories. ❤️</p>
-    </main>
+<script>
+/* EDIT OR ADD YOUR MESSAGES HERE */
 
-    <!-- RECIPIENT PAGE -->
-    <main class="container hidden" id="recipientView">
-      <p>🎄 A LITTLE CHRISTMAS SURPRISE 🎄</p>
+const messages = {
+ love: [
+  "You make ordinary moments feel special. I'm grateful to have you in my life. May your Christmas be as beautiful as your heart. Merry Christmas, my love. ❤️",
+  "My favourite gift isn't under the tree. It's the joy of having you in my life. Wishing you a magical Christmas. ❤️",
+  "May your Christmas be filled with warmth, laughter and all the love you deserve. You mean so much to me. ❤️"
+ ],
+ mum: [
+  "Thank you for the beautiful gift of our child. I appreciate you and the mother you are. Wishing you peace, happiness and a beautiful Christmas. ❤️",
+  "I appreciate the special role you play in our child's life. May life bring you kindness, joy and countless reasons to smile. Merry Christmas. 🌷",
+  "Our child is a blessing that will always connect us. Thank you for being part of that beautiful journey. Wishing you a peaceful Christmas. ❤️"
+ ],
+ family: [
+  "Family makes life beautiful. May this Christmas bring you laughter, peace and wonderful memories. Sending you lots of love. ❤️",
+  "Wishing you a Christmas filled with warmth, happiness and blessings. You are appreciated more than words can say. 🎄"
+ ],
+ friend: [
+  "Good friends make life's journey brighter. Thank you for being one of the good ones. Have a beautiful Christmas! 🤗",
+  "Here's to laughter, good memories and brighter days ahead. Wishing you a joyful Christmas! 🎄"
+ ],
+ thanks: [
+  "Just a little reminder that you are appreciated. Thank you for being you. May your Christmas be filled with happiness and peace. ❤️",
+  "Some people make life brighter simply by being in it. You're one of them. Wishing you a beautiful Christmas. ✨"
+ ]
+};
 
-      <h1 id="greeting"></h1>
+/* LINK GENERATOR: MESSAGE TEXT IS NEVER ADDED TO THE URL */
 
-      <img id="personPhoto" class="photo" src="" alt="Special photo" />
+let generatedLink = "";
 
-      <p class="subtitle">A little moment, made just for you.</p>
+function createLink(){
+ const name = document.getElementById("recipient").value.trim();
+ const category = document.getElementById("category").value;
+ const sender = document.getElementById("sender").value.trim();
 
-      <button id="revealButton" onclick="revealMessage()">
-        Open Your Surprise ❤️
-      </button>
+ if(!name){
+  alert("Please enter the recipient's name.");
+  return;
+ }
 
-      <section id="messageSection" class="reveal">
-        <div id="displayMessage" class="message"></div>
-        <p class="signature" id="displaySender"></p>
-      </section>
+ const number = Math.floor(Math.random()*messages[category].length);
+ const url = new URL(window.location.href);
+ url.search = "";
+ url.searchParams.set("c",category);
+ url.searchParams.set("s",number);
+ url.searchParams.set("to",name);
+ if(sender) url.searchParams.set("from",sender);
 
-      <p class="notice">
-        Made with love from MastaComp Solutions. Merry Christmas 🎄
-      </p>
-    </main>
+ generatedLink = url.toString();
 
-    <script>
-      /* SAVED SURPRISES */
+ document.getElementById("result").textContent = generatedLink;
+ document.getElementById("copy").classList.remove("hidden");
+ document.getElementById("whatsapp").classList.remove("hidden");
+}
 
-      const messages = {
-        love01: {
-          kind: "love",
-          photo: "love-photo.png",
+async function copyLink(){
+ try{
+  await navigator.clipboard.writeText(generatedLink);
+  alert("Link copied!");
+ }catch(e){
+  prompt("Copy your link:",generatedLink);
+ }
+}
 
-          message: `My beautiful love,
+function shareWhatsApp(){
+ const text = "I made a little Christmas surprise for you ❤️ Open it here: "+generatedLink;
+ window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank");
+}
 
-This Christmas, I want you to know how special you are to me. Having you in my life is a gift I never want to take for granted.
+/* RECIPIENT VIEW */
 
-Thank you for the laughter, the love, the beautiful memories and all the little things that make you uniquely you. I may not always find the perfect words to express how I feel, but please know that you hold a very special place in my heart.
+const params = new URLSearchParams(window.location.search);
+const name = params.get("to");
+const category = params.get("c");
+const sender = params.get("from");
+const number = Number(params.get("s"));
 
-I hope this Christmas reminds you how loved, valued and appreciated you are.
+if(name && messages[category] && Number.isInteger(number) &&
+ number >= 0 && number < messages[category].length){
 
-Merry Christmas, my love. I love you ❤️
+ document.getElementById("creator").classList.add("hidden");
+ document.getElementById("recipientView").classList.remove("hidden");
+ document.getElementById("heading").textContent = "A Little Surprise ❤️";
+ document.getElementById("intro").textContent = "Made especially for you.";
+ document.getElementById("greeting").textContent = "Dear "+name+",";
+}
 
-Always yours. ❤️`,
-        },
+function revealMessage(){
+ document.getElementById("message").textContent = messages[category][number];
+ document.getElementById("signature").textContent =
+  sender ? "With love, "+sender : "With warm wishes ❤️";
 
-        mum01: {
-          kind: "mum",
-          photo: "mum-photo.png",
+ document.getElementById("messageArea").classList.remove("hidden");
+ document.getElementById("reveal").classList.add("hidden");
+}
 
-          message: `To a very special woman,
-
-This Christmas, I want to take a moment to appreciate you.
-Thank you for the beautiful gift of our child. It's a blessing that will always connect us in a very special way. I appreciate the woman you are, the mother you continue to be, and the role you play in our child's life.
-Life may not always be perfect, but I never want to overlook the things worth appreciating. You deserve kindness, happiness, peace and all the beautiful things life has to offer.
-May this Christmas bring you warmth, joy and countless reasons to smile.
-
-Merry Christmas Mama Vee. ❤️🎄`,
-        },
-      };
-
-      /* CREATE LINK */
-
-      function createLink() {
-        const id = document.getElementById("kind").value;
-
-        const recipient = document.getElementById("recipient").value.trim();
-        const sender = document.getElementById("sender").value.trim();
-
-        if (!recipient) {
-          alert("Please enter the recipient's name.");
-          return;
-        }
-
-        const base = window.location.origin + window.location.pathname;
-
-        const link =
-          base +
-          "?id=" +
-          id +
-          "&to=" +
-          encodeURIComponent(recipient) +
-          "&from=" +
-          encodeURIComponent(sender);
-
-        document.getElementById("generatedLink").value = link;
-        document.getElementById("result").classList.remove("hidden");
-      }
-
-      /* COPY LINK */
-
-      function copyLink() {
-        const input = document.getElementById("generatedLink");
-
-        navigator.clipboard
-          .writeText(input.value)
-          .then(() => alert("Link copied!"))
-          .catch(() => {
-            input.select();
-            document.execCommand("copy");
-            alert("Link copied!");
-          });
-      }
-
-      /* WHATSAPP SHARE */
-
-      function shareWhatsApp() {
-        const link = document.getElementById("generatedLink").value;
-
-        const text = "I've made a little Christmas surprise for you ❤️🎄 ";
-
-        window.open(
-          "https://wa.me/?text=" + encodeURIComponent(text + link),
-          "_blank",
-        );
-      }
-
-      /* SHOW SURPRISE */
-
-      function showSurprise() {
-        const params = new URLSearchParams(window.location.search);
-
-        const id = params.get("id");
-
-        if (!id) return;
-
-        const surprise = messages[id];
-
-        if (!surprise) {
-          alert("This surprise could not be found.");
-          return;
-        }
-
-        const recipient = params.get("to") || "someone special";
-        const sender = params.get("from") || "";
-
-        document.getElementById("creator").classList.add("hidden");
-        document.getElementById("recipientView").classList.remove("hidden");
-
-        if (surprise.kind === "mum") {
-          document.body.classList.add("mum-theme");
-        }
-
-        document.getElementById("greeting").textContent =
-          "Merry Christmas, " + recipient + " ❤️";
-
-        document.getElementById("personPhoto").src = surprise.photo;
-
-        document.getElementById("displayMessage").textContent =
-          surprise.message;
-
-        document.getElementById("displaySender").textContent = sender;
-
-        document.title = "A Christmas Surprise ❤️";
-      }
-
-      /* REVEAL MESSAGE */
-
-      function revealMessage() {
-        document.getElementById("messageSection").classList.add("show");
-
-        document.getElementById("revealButton").classList.add("hidden");
-      }
-
-      /* INITIALISE */
-
-      showSurprise();
-    </script>
-  </body>
+function createAnother(){
+ window.location.href = window.location.pathname;
+}
+</script>
+</body>
 </html>
